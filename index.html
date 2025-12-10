@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>NLRC Railway Runner</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="game-container">
+        <!-- UI Overlay -->
+        <div id="ui-layer">
+            <div id="hud" class="hidden">
+                <div class="score-board">
+                    <span id="score">0</span>
+                    <span id="multiplier">x1</span>
+                </div>
+                <div class="coin-board">
+                    <img src="https://raw.githubusercontent.com/google/material-design-icons/master/png/action/account_balance_wallet/materialicons/24dp/1x/baseline_account_balance_wallet_black_24dp.png" alt="coins" width="24">
+                    <span id="coins">0</span>
+                </div>
+            </div>
+
+            <div id="main-menu" class="active">
+                <h1>NLRC<br>RAILWAY RUNNER</h1>
+                <p>Tap to Start</p>
+                <div class="character-select">
+                    <!-- Character preview placeholders later -->
+                </div>
+            </div>
+
+            <div id="game-over" class="hidden">
+                <h1>BUSTED!</h1>
+                <p>Score: <span id="final-score">0</span></p>
+                <button id="restart-btn">RUN AGAIN</button>
+            </div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="src/game.js"></script>
+</body>
+</html>
